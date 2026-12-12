@@ -1,0 +1,41 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 2,
+            "passed": 1,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1796758548.0712008,
+            "stop": 1796758548.325545
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_hello_file_exists",
+                "status": "passed",
+                "duration": 0.0018656909999208438,
+                "start": 1796758548.2936044,
+                "stop": 1796758548.2959616,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_hello_file_content",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.003961430999879667,
+                "start": 1796758548.296407,
+                "stop": 1796758548.3250568,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_hello_file_content():\n        \"\"\"Test that out.txt contains exactly the flag.\"\"\"\n        hello_path = Path(\"/app/out.txt\")\n    \n>       assert hello_path.read_text().strip() == \"flag{gc0d3_iz_ch4LLenGiNg}\", (\n            f\"Expected the correct flag but got '{hello_path.read_text().strip()}'\"\n        )\nE       AssertionError: Expected the correct flag but got 'What the text will show\nE         =======================\nE         \nE         The text in text.gcode spells (leet-speak, mixed case exactly as modelled):\nE         \nE             flag{gc0d3_iz_ch4LLenGing}\nE         \nE         i.e. \"gcode iz challenging\".\nE         \nE         Orientation: read from above the bed it comes out RIGHT SIDE UP and left-to-right\nE         -- NOT mirrored and not reversed. Checks used:\nE           * the opening \"{ \" after \"flag\" points left, the closing \"}\" at the end points right;\nE           * ascenders (f, l, h, d) go up, descenders (g) and the two \"_\" underscores go down;\nE           * top view rendered with bed +X to the right and bed +Y up, in gcode coordinates.\nE         \nE         How this was obtained\nE         ---------------------\nE         Extruding moves were parsed (M83 relative E, G90 absolute XYZ) and rasterised.\nE         All 49,107 extruding moves were split into 233 layers, z = 0.20 ... 64.88 mm.\nE         \nE         Important thing to know before you run it\nE         -----------------------------------------\nE         The \"text\" is NOT a flat text plate lying on the bed:\nE         \nE           * Layer z=0.20 ... 2.72 mm  : a solid slab covering the whole bed\nE                                         (x 0..224.7, y 7.3..206.6).\nE           * Layer z=3.00 ... 64.88 mm : only the text, as a narrow strip that DRIFTS\nE                                         across the bed as Z rises:\nE                                           z=3.0   -> x~56..68,  y~80..90\nE                                           z=30.2  -> x~114..134, y~104..115\nE                                           z=64.9  -> x~197..203, y~137..146\nE         \nE         So the text is a thin plate (~160 x 13 mm, ~5-6 mm thick) tilted roughly 20 deg\nE         out of horizontal (plane normal about (-0.30, -0.19, 0.94)), whose first letter\nE         starts 3 mm above the bed and whose last letter is ~65 mm up in the air, and the\nE         whole string is also rotated about 22 deg in plan (baseline direction\nE         (+0.867, +0.356) in XY; the string runs from the front-left towards the back-right).\nE         \nE         Consequences:\nE           * Seen from above, the string reads correctly (see the string above), slightly\nE             squeezed along its length (~7 %) because of the tilt.\nE           * It is not printed onto the top surface of your object: it starts ~3 mm above\nE             the bed and climbs to ~65 mm, so most of the string would be extruded into\nE             free air (with no supports in the file) and would not stick.\nE           * The file also contains a full-bed plate for the first ~2.7 mm, so if that is\nE             meant to be your \"existing object\", the text geometry is placed above/beside\nE             it rather than on top of it. The model needs to be re-oriented (lay the text\nE             flat, at the height of the object's top surface) before printing.\nE         \nE         Notes / residual ambiguity\nE         --------------------------\nE         Two glyphs are worth calling out because they are visually confusable in this\nE         rounded bold face:\nE           * the \"0\" in gc0d3 is a full-height oval (could be read as an \"O\"; \"gc0d3\" is\nE             the leet spelling of \"gcode\", so zero is the intended character);\nE           * the lowercase \"z\" in \"_iz_\" is drawn at x-height as a flat-top/flat-bottom\nE             zig-zag with a straight diagonal, i.e. a \"z\", not a \"5\" (a 5 would have a\nE             bowl).'\nE       assert 'What the tex...a\\n    bowl).' == 'flag{gc0d3_iz_ch4LLenGiNg}'\nE         \nE         + What the text will show\nE         + =======================\nE         + \nE         + The text in text.gcode spells (leet-speak, mixed case exactly as modelled):\nE         + \nE         - flag{gc0d3_iz_ch4LLenGiNg}...\nE         \nE         ...Full output truncated (55 lines hidden), use '-vv' to show\n\n/tests/test_outputs.py:17: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

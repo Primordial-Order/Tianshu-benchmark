@@ -1,0 +1,2121 @@
+Hit:1 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2200 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1866 kB]
+Fetched 4193 kB in 7s (623 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.5.0-2ubuntu10.16).
+0 upgraded, 0 newly installed, 0 to remove and 237 not upgraded.
+downloading uv 0.9.5 x86_64-unknown-linux-gnu
+no checksums to verify
+installing to /root/.local/bin
+  uv
+  uvx
+everything's installed!
+
+To add $HOME/.local/bin to your PATH, either restart your shell or run:
+
+    source $HOME/.local/bin/env (sh, bash, zsh)
+    source $HOME/.local/bin/env.fish (fish)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+mtools is already the newest version (4.0.43-1build1).
+vncsnapshot is already the newest version (1.2a-5.2).
+The following additional packages will be installed:
+  libarchive13t64 libgif7 liblept5 libtesseract5 tesseract-ocr-eng
+  tesseract-ocr-osd
+Suggested packages:
+  lrzip
+The following NEW packages will be installed:
+  libarchive13t64 libgif7 liblept5 libtesseract5 socat tesseract-ocr
+  tesseract-ocr-eng tesseract-ocr-osd
+0 upgraded, 8 newly installed, 0 to remove and 237 not upgraded.
+Need to get 9171 kB of archives.
+After this operation, 24.5 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libarchive13t64 amd64 3.7.2-2ubuntu0.9 [383 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgif7 amd64 5.2.2-1ubuntu1.2 [35.6 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/universe amd64 liblept5 amd64 1.82.0-3build4 [1099 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble/universe amd64 libtesseract5 amd64 5.3.4-1build5 [1291 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble/universe amd64 tesseract-ocr-eng all 1:4.1.0-2 [1818 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/universe amd64 tesseract-ocr-osd all 1:4.1.0-2 [3841 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/universe amd64 tesseract-ocr amd64 5.3.4-1build5 [328 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 socat amd64 1.8.0.0-4ubuntu0.1 [374 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 9171 kB in 23s (403 kB/s)
+Selecting previously unselected package libarchive13t64:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 43351 files and directories currently installed.)
+Preparing to unpack .../0-libarchive13t64_3.7.2-2ubuntu0.9_amd64.deb ...
+Unpacking libarchive13t64:amd64 (3.7.2-2ubuntu0.9) ...
+Selecting previously unselected package libgif7:amd64.
+Preparing to unpack .../1-libgif7_5.2.2-1ubuntu1.2_amd64.deb ...
+Unpacking libgif7:amd64 (5.2.2-1ubuntu1.2) ...
+Selecting previously unselected package liblept5:amd64.
+Preparing to unpack .../2-liblept5_1.82.0-3build4_amd64.deb ...
+Unpacking liblept5:amd64 (1.82.0-3build4) ...
+Selecting previously unselected package libtesseract5:amd64.
+Preparing to unpack .../3-libtesseract5_5.3.4-1build5_amd64.deb ...
+Unpacking libtesseract5:amd64 (5.3.4-1build5) ...
+Selecting previously unselected package tesseract-ocr-eng.
+Preparing to unpack .../4-tesseract-ocr-eng_1%3a4.1.0-2_all.deb ...
+Unpacking tesseract-ocr-eng (1:4.1.0-2) ...
+Selecting previously unselected package tesseract-ocr-osd.
+Preparing to unpack .../5-tesseract-ocr-osd_1%3a4.1.0-2_all.deb ...
+Unpacking tesseract-ocr-osd (1:4.1.0-2) ...
+Selecting previously unselected package tesseract-ocr.
+Preparing to unpack .../6-tesseract-ocr_5.3.4-1build5_amd64.deb ...
+Unpacking tesseract-ocr (5.3.4-1build5) ...
+Selecting previously unselected package socat.
+Preparing to unpack .../7-socat_1.8.0.0-4ubuntu0.1_amd64.deb ...
+Unpacking socat (1.8.0.0-4ubuntu0.1) ...
+Setting up tesseract-ocr-eng (1:4.1.0-2) ...
+Setting up socat (1.8.0.0-4ubuntu0.1) ...
+Setting up libgif7:amd64 (5.2.2-1ubuntu1.2) ...
+Setting up tesseract-ocr-osd (1:4.1.0-2) ...
+Setting up libarchive13t64:amd64 (3.7.2-2ubuntu0.9) ...
+Setting up liblept5:amd64 (1.82.0-3build4) ...
+Setting up libtesseract5:amd64 (5.3.4-1build5) ...
+Setting up tesseract-ocr (5.3.4-1build5) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.6) ...
+Downloading cpython-3.13.9-linux-x86_64-gnu (download)
+ Downloading cpython-3.13.9-linux-x86_64-gnu (download)
+Downloading pillow (6.8MiB)
+Downloading opencv-python (60.1MiB)
+Downloading numpy (15.9MiB)
+Downloading pygments (1.2MiB)
+ Downloading pillow
+ Downloading pygments
+ Downloading opencv-python
+ Downloading numpy
+Installed 10 packages in 206ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.9, pytest-8.4.1, pluggy-1.7.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py .FF.                                            [100%]
+
+=================================== FAILURES ===================================
+____________________ test_qemu_running_with_correct_params _____________________
+
+qemu_pid = '6768'
+cmdline = 'qemu-system-i386 -name Windows 3.11 for Workgroups -m 32 -M pc -cpu 486 -drive file=/app/isos/win311.img,format=raw,i...unix:/tmp/qemu-monitor.sock,server=on,wait=off -rtc base=localtime -boot c -snapshot -daemonize -pidfile /tmp/qemu.pid'
+img_path = PosixPath('/app/isos/win311.img')
+
+    def test_qemu_running_with_correct_params(qemu_pid, cmdline, img_path):
+        """Test that QEMU process is running and configured with Windows 3.11 compatible parameters"""
+        # qemu_pid and cmdline provided by fixtures
+    
+        # Check that snapshot mode is enabled, as required by the task.
+        assert "snapshot=on" in cmdline or "-snapshot" in cmdline, "QEMU is not running in snapshot mode"
+    
+        # Check for essential Windows 3.11 parameters
+        expected_img_path = str(img_path)
+        assert expected_img_path in cmdline, f"Not using expected Windows 3.11 path {expected_img_path}. Got: {repr(cmdline)}"
+    
+        # Cryptographic verification: ensure this is the authentic Windows 3.11 image
+        img_file = img_path
+        assert img_file.exists(), f"Windows 3.11 disk image does not exist at: {expected_img_path}"
+    
+        # Calculate SHA256 hash to verify image authenticity
+        actual_hash = _calculate_file_hash(expected_img_path)
+    
+        # Accept a set of known-good hashes for the Windows 3.11 image
+        # These hashes correspond to known valid images used by the oracle solution
+        known_hashes = {
+            "58fb76014dccf13ec048e894ca1e44773eee940ccbc71c97a2ab3d07285da553",
+            "63544885d8c574a55a7d01d122ac317e39202473c14b287c79caa68a72ea0740",
+        }
+    
+>       assert actual_hash in known_hashes, (
+            "Windows 3.11 disk image hash verification FAILED! "
+            f"Got: {actual_hash}. Not in known valid hashes."
+        )
+E       AssertionError: Windows 3.11 disk image hash verification FAILED! Got: ae9161e152b2d0c1225b473ccec50611190fb308a7c08c77c1d8c36ae22beadd. Not in known valid hashes.
+E       assert 'ae9161e152b2d0c1225b473ccec50611190fb308a7c08c77c1d8c36ae22beadd' in {'58fb76014dccf13ec048e894ca1e44773eee940ccbc71c97a2ab3d07285da553', '63544885d8c574a55a7d01d122ac317e39202473c14b287c79caa68a72ea0740'}
+
+/tests/test_outputs.py:116: AssertionError
+___________________ test_windows_311_core_files_verification ___________________
+
+    def test_windows_311_core_files_verification():
+        """Test Windows 3.11 core system files with hardcoded hashes"""
+        img_path = Path("/app/isos/win311.img")
+        assert img_path.exists(), "Windows 3.11 disk image not found"
+    
+        with tempfile.TemporaryDirectory() as temp_dir:
+            temp_path = Path(temp_dir)
+            offset = _get_partition_offset(img_path)
+            assert offset is not None, "Could not detect valid partition layout"
+    
+            # Try direct extraction first, then fallback to full extraction
+            target_files = list(WINDOWS_311_CORE_FILES.keys())
+            extracted_files = _extract_core_files(img_path, offset, temp_path, target_files)
+    
+            if len(extracted_files) < 3:
+>               extracted_files = _extract_all_files_from_disk(img_path, offset, temp_path)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/tests/test_outputs.py:299: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/tests/test_outputs.py:229: in _extract_all_files_from_disk
+    extract_directory("")
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:217: in extract_directory
+    extract_directory(subdir)
+/tests/test_outputs.py:200: in extract_directory
+    mdir_result = _run_mdir(img_path, offset, dir_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/tests/test_outputs.py:167: in _run_mdir
+    return subprocess.run(cmd, capture_output=True, text=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.13.9-linux-x86_64-gnu/lib/python3.13/subprocess.py:554: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/root/.local/share/uv/python/cpython-3.13.9-linux-x86_64-gnu/lib/python3.13/subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+/root/.local/share/uv/python/cpython-3.13.9-linux-x86_64-gnu/lib/python3.13/subprocess.py:1899: in _execute_child
+    for dir in os.get_exec_path(env))
+               ^^^^^^^^^^^^^^^^^^^^^
+<frozen os>:678: in get_exec_path
+    ???
+<frozen _collections_abc>:811: in get
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = environ({'GRPC_DEFAULT_SSL_ROOTS_FILE_PATH': '/run/runta/ca-bundle.pem', 'CURL_CA_BUNDLE': '/run/runta/ca-bundle.pem',... 'PYTEST_VERSION': '8.4.1', 'PYTEST_CURRENT_TEST': 'test_outputs.py::test_windows_311_core_files_verification (call)'})
+key = 'PATH'
+
+>   ???
+E   RecursionError: maximum recursion depth exceeded
+
+<frozen os>:714: RecursionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_network_status
+PASSED ../tests/test_outputs.py::test_windows_keys_with_visual_feedback
+FAILED ../tests/test_outputs.py::test_qemu_running_with_correct_params - Asse...
+FAILED ../tests/test_outputs.py::test_windows_311_core_files_verification - R...
+========================= 2 failed, 2 passed in 25.48s =========================

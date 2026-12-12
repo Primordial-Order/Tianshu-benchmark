@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1796994526.7809834,
+            "stop": 1796994607.5415316
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_apply_macros_exists",
+                "status": "passed",
+                "duration": 0.001529266000034113,
+                "start": 1796994526.9455512,
+                "stop": 1796994526.9476807,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_apply_macros_well_formed",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.001826114000095913,
+                "start": 1796994526.9481466,
+                "stop": 1796994526.974813,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_apply_macros_well_formed():\n        \"\"\"\n        Ensure the Vim macros script is well-formed and includes required commands and\n        only valid commands.\n        \"\"\"\n        text = APPLY_SCRIPT.read_text(encoding=\"utf-8\", errors=\"ignore\")\n        # Parse the script content\n        lines = [\n            line.strip()\n            for line in text.split(\"\\n\")\n            if line.strip() and not line.strip().startswith('\"')\n        ]\n        # Any use of :%normal! must be exactly with @a/@b/@c\n        other_normals = re.findall(r\"^\\s*:%normal!\\s+(\\S+)\", text, re.MULTILINE)\n        assert all(tok in (\"@a\", \"@b\", \"@c\") for tok in other_normals), (\n            f\"Only @a/@b/@c may be used with :%normal!, found: {other_normals}\"\n        )\n        # Check for required components\n        has_exit = any(line in (\":wq\", \":x\") for line in lines)\n        # Check for setreg calls for all three registers (flexible quote matching)\n        setreg_a = any(re.search(r\"call setreg\\(['\\\"]a['\\\"],\", line) for line in lines)\n        setreg_b = any(re.search(r\"call setreg\\(['\\\"]b['\\\"],\", line) for line in lines)\n        setreg_c = any(re.search(r\"call setreg\\(['\\\"]c['\\\"],\", line) for line in lines)\n        # Check for macro execution calls for all three registers\n        exec_a = any(\":%normal! @a\" in line for line in lines)\n        exec_b = any(\":%normal! @b\" in line for line in lines)\n        exec_c = any(\":%normal! @c\" in line for line in lines)\n        # Validate required components\n>       assert has_exit, \"Missing :wq or :x\"\nE       AssertionError: Missing :wq or :x\nE       assert False\n\n/tests/test_outputs.py:156: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_apply_macros_runs",
+                "status": "passed",
+                "duration": 80.17309087100011,
+                "start": 1796994526.9751852,
+                "stop": 1796994607.1501927,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_input_equiv_expected",
+                "status": "passed",
+                "duration": 0.36716171199987,
+                "start": 1796994607.151448,
+                "stop": 1796994607.5190034,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_macros_nonempty_and_efficient",
+                "status": "passed",
+                "duration": 0.02145141699998021,
+                "start": 1796994607.5193996,
+                "stop": 1796994607.5411127,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

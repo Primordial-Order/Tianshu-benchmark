@@ -1,0 +1,41 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 2,
+            "passed": 1,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1796302637.6769035,
+            "stop": 1796302637.8158572
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_hello_file_exists",
+                "status": "passed",
+                "duration": 0.0005590660000507341,
+                "start": 1796302637.80012,
+                "stop": 1796302637.8009596,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_hello_file_content",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0017985289998705412,
+                "start": 1796302637.801186,
+                "stop": 1796302637.8155792,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_hello_file_content():\n        \"\"\"Test that out.txt contains exactly the flag.\"\"\"\n        hello_path = Path(\"/app/out.txt\")\n    \n>       assert hello_path.read_text().strip() == \"flag{gc0d3_iz_ch4LLenGiNg}\", (\n            f\"Expected the correct flag but got '{hello_path.read_text().strip()}'\"\n        )\nE       AssertionError: Expected the correct flag but got 'flag{gc0d3_iz_ch4LLenGiNg}\nE         \nE         --- how this was read out of text.gcode ---\nE         \nE         Objects in the file (M486 markers):\nE           S0 \"Embossed text\"  -> the text, x 55.5..204.4  y 79.7..146.9  z 0.20..64.88 mm (232 layers)\nE           S1 \"Shape-Box\"      -> a solid 199 x 199 x 2.72 mm plate (first 10 layers, 25.3..224.7 / 7.3..206.6)\nE         \nE         All extrusion moves (M83 = relative E, E>0) were collected and projected along the\nE         text's own reading/up axes (the text is not horizontal: it climbs at ~20 deg, slope\nE         0.37 mm of Z per mm along the string). Character-by-character bounding boxes in the\nE         rectified plane confirm 25 glyphs of one line, letter heights matching x-height /\nE         cap-height / descender, so the string is:\nE         \nE           f l a g { g c 0 d 3 _ i z _ c h 4 L L e n G i N g }\nE         \nE         Read from directly above the print (X to the right, Y to the back = normal print\nE         orientation) it is NOT mirrored - it reads exactly as above.\nE         \nE         --- but note what the print will actually do ---\nE         \nE         * The text is not a flat emboss lying on top of anything. It is a ~6 mm tall, hollow\nE           (2 perimeters, no infill, no top/bottom skin) shell of the letterforms, skewed so\nE           that the whole line rises from Z=0.20 at the \"f\" up to Z=64.88 at the final \"}\".\nE           Each layer only prints a ~16..20 mm slice of the string (about 3-4 characters) and\nE           the slice slides along the string as Z increases - e.g. Z=0.20 touches only the \"f\",\nE           Z=6.9 the \"flag\", Z=33.8 the \"_ch\", and Z=64.88 just the closing \"}\".\nE         * The first characters start at Z=0.20 inside the footprint of the Shape-Box plate\nE           (x 56..66, y 80..91 lies inside 25..225 / 7..207) and inside the same Z range\nE           (0.2..2.72), so the nozzle prints the text into the volume already filled by the\nE           plate in those layers.\nE         * Everything above Z~2.7 is free-standing: there is no support object in the file at\nE           all (only the two M486 objects above), so the rest of the line is printed in mid air.\nE         \nE         Bottom line: the string encoded in the file is flag{gc0d3_iz_ch4LLenGiNg} and it is\nE         what you see looking straight down at the finished part, but as sliced the text is a\nE         slanted, unsupported banner that starts inside the plate - it will not come out as a\nE         flat readable text on your existing object.'\nE       assert 'flag{gc0d3_i...sting object.' == 'flag{gc0d3_iz_ch4LLenGiNg}'\nE         \nE         - flag{gc0d3_iz_ch4LLenGiNg}\nE         + flag{gc0d3_iz_ch4LLenGiNg}\nE         ?                           +\nE         + \nE         + --- how this was read out of text.gcode ---\nE         + ...\nE         \nE         ...Full output truncated (34 lines hidden), use '-vv' to show\n\n/tests/test_outputs.py:17: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

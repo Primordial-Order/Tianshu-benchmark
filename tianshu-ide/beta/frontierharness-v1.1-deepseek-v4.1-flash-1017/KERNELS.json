@@ -1,0 +1,38 @@
+{
+  "policy": "Closed-source evaluation kernels are excluded from public artifacts; SHA-256 fingerprints are published for version-pinning transparency.",
+  "kernels": [
+    {
+      "kernel_short_id": "27173e93",
+      "tarball_included_in_public_pack": false,
+      "tarball_sha256": "0c50e2cf8ee20a1c93c9e4334f67b353fa9e38543b371079e1cd1af7a9c14925",
+      "tarball_bytes": 43752815,
+      "scored_tasks_by_round": {
+        "round1": 38,
+        "round2": 62,
+        "round3": 62,
+        "round4": 62
+      },
+      "note": "Closed-source evaluation kernel; only cryptographic fingerprint is published for build-pinning verification."
+    },
+    {
+      "kernel_short_id": "9494ce91",
+      "tarball_included_in_public_pack": false,
+      "tarball_sha256": "36308c032b9c4bd1cee0f99930d46183a9c299b96bca531815e8f03edb922755",
+      "tarball_bytes": 43666053,
+      "scored_tasks_by_round": {
+        "round1": 12
+      },
+      "note": "Closed-source evaluation kernel; only cryptographic fingerprint is published for build-pinning verification."
+    },
+    {
+      "kernel_short_id": "eb4ac177",
+      "tarball_included_in_public_pack": false,
+      "tarball_sha256": "00735aa09aaa7774afc045ad0e2232d1031db4b46bafaa38a61f7ed084230412",
+      "tarball_bytes": 43726720,
+      "scored_tasks_by_round": {
+        "round1": 10
+      },
+      "note": "Closed-source evaluation kernel; only cryptographic fingerprint is published for build-pinning verification."
+    }
+  ]
+}

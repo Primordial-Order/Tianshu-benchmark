@@ -1,0 +1,38 @@
+{
+    "reportFormat": "CTRF",
+    "specVersion": "0.0.0",
+    "timestamp": "2026-12-09T04:53:35.107033+00:00",
+    "generatedBy": "pytest",
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "9.1.1"
+        },
+        "summary": {
+            "tests": 1,
+            "passed": 1,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1796792014983,
+            "stop": 1796792015106
+        },
+        "environment": {
+            "buildName": "Pytest JSON CTRF Report",
+            "buildNumber": "000",
+            "buildUrl": "https://ctrf.io"
+        },
+        "tests": [
+            {
+                "name": "test_scoring.py::test_intrastat_all_or_nothing",
+                "status": "passed",
+                "duration": 19,
+                "start": 1796792015087,
+                "stop": 1796792015106,
+                "retries": 0,
+                "file_path": "test_scoring.py"
+            }
+        ]
+    }
+}

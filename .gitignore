@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+secrets.json
+*.tar.gz
+*.tgz
+*.zip
+*.dmg
+*.app
+*.map
